@@ -1,0 +1,30 @@
+{"skill": "f578aba9.2ad7e7f9", "harness": "1.1", 
+ "name": "Receitas do Martin",
+ "prompt": "Um widget do meu caderno de receitas no meu celular. Eu vou te dando as receitas e você vai abastecendo aqui",
+ "look": {
+  "level": 3,
+  "style": "Dish of the day",
+  "idea": "One recipe to cook today, and the others",
+  "hero": "Today's dish seen from above beside its title",
+  "archetype": "picture",
+  "palette": "flat warm vanilla with caramel brown, deep brown in dark mode, dishes in their food colors",
+  "type": "default, titles bold"
+ },
+ "hosts": [],
+ "location": false,
+ "feed": true,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "chat",
+   "origin": "asked",
+   "words": "eu vou te dando as receitas e você vai abastecendo aqui"
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
