@@ -34,6 +34,7 @@ const FOOD = {
   pave: d => [dot(d, 0, 0, 0.72, "#FFD9A0"), ...[[-0.15, -0.14], [0.15, -0.1], [0, 0.17]].map(([x, y]) => Path({ d: [["M", 0.5, 1], ["C", 0, 0.7, 0, 0.1, 0.5, 0.15], ["C", 1, 0.1, 1, 0.7, 0.5, 1], ["Z"]], fill: "#DB2B3D", width: 0.25 * d, height: 0.27 * d, offset: { x: x * d, y: y * d } }))],
   bolo: d => [dot(d, 0, 0, 0.72, "#E08A2E"), ...[[-0.15, -0.09], [0.15, -0.09], [0, 0.16]].map(([x, y]) => Circle({ width: 0.17 * d, height: 0.17 * d, stroke: "#FFE066", lineWidth: 0.09 * d, offset: { x: x * d, y: y * d } }))],
   belga: d => [dot(d, 0, 0, 0.74, "#C98B4A"), dot(d, 0, 0, 0.6, "#FFF1CF"), ...[[-0.14, -0.12, 25], [0.13, -0.1, -40], [0, 0.03, 70], [-0.12, 0.15, -15], [0.14, 0.13, 35]].map(([x, y, a]) => Capsule({ width: 0.17 * d, height: 0.06 * d, fill: "#D9A45F", rotation: a, offset: { x: x * d, y: y * d } }))],
+  biscoito: d => [[0, -0.19], [-0.18, 0.12], [0.18, 0.12]].flatMap(([x, y]) => [dot(d, x, y, 0.34, "#E0A24E"), dot(d, x, y, 0.15, "#C2303A")]),
   torta: d => [dot(d, 0, 0, 0.74, "#E39A3B"), ...[-0.15, 0, 0.15].flatMap(k => [Capsule({ width: 0.58 * d, height: 0.06 * d, fill: "#FFD98A", offset: { x: 0, y: k * d } }), Capsule({ width: 0.06 * d, height: 0.58 * d, fill: "#FFD98A", offset: { x: k * d, y: 0 } })])],
   prato: d => [dot(d, 0, 0, 0.66, "#E8763A"), dot(d, -0.1, -0.08, 0.2, "#6FA544"), dot(d, 0.12, 0.08, 0.2, "#FFD36B")],
 };
